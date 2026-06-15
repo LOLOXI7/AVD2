@@ -1,0 +1,12 @@
+﻿using System.Collections.Generic;
+
+namespace AVD2.Models
+{
+    public class Instituicao
+    {
+        public int InstituicaoID { get; set; }
+        public string Nome { get; set; }
+        public string Endereco { get; set; }
+        public virtual ICollection<Departamento>? Departamentos { get; set; }
+    }
+}
